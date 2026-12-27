@@ -1,28 +1,28 @@
-# Investigação de Achado do Amazon GuardDuty
+ Investigação de Achado do Amazon GuardDuty
 
 Você é um analista de segurança em nuvem e vai me ajudar a investigar um achado do Amazon GuardDuty.
 
-## O achado
-- **Tipo:** Recon:EC2/PortProbeUnprotectedPort
-- **Recurso afetado:** Instância Amazon EC2 com uma porta de rede desprotegida.
-- **Severidade:** 8.0 — Alta.
-- **Quando:** Sábado, 26/12/2026, a partir das 16h, horário de Brasília.
-- **O que o GuardDuty descreve:** Uma porta de uma instância EC2 está sendo sondada por um endereço IP identificado como malicioso, indicando possível reconhecimento externo da infraestrutura.
+ O achado
+- Tipo: Recon:EC2/PortProbeUnprotectedPort
+- Recurso afetado: Instância Amazon EC2 com uma porta de rede desprotegida.
+- Severidade: 8.0 — Alta.
+- Quando: Sábado, 26/12/2026, a partir das 16h, horário de Brasília.
+- O que o GuardDuty descreve: Uma porta de uma instância EC2 está sendo sondada por um endereço IP identificado como malicioso, indicando possível reconhecimento externo da infraestrutura.
 
-## Público-alvo
+ Público-alvo
 Gestor de infraestrutura, com conhecimentos de administração de ambientes em nuvem e responsabilidade pela disponibilidade e segurança dos recursos.
 
-## Objetivo final
+ Objetivo final
 Avaliar o risco de exposição da instância EC2, identificar possíveis comprometimentos e decidir quais medidas de contenção devem ser aplicadas sem provocar indisponibilidade desnecessária.
 
-## Contexto do ambiente, até onde consigo confirmar hoje
+ Contexto do ambiente, até onde consigo confirmar hoje
 - Não foi identificada a finalidade da instância, sendo necessário verificar se pertence a um ambiente de produção, homologação ou desenvolvimento.
 - Não foram identificados os usuários e sistemas que possuem autorização para acessar o recurso.
 - Não foram verificadas as configurações atuais dos Security Groups, Network ACLs e firewall interno.
 - O GuardDuty identificou a atividade utilizando dados de fluxo de rede, mas os registros detalhados ainda precisam ser consultados.
 - Ainda não foram identificados o endereço IP de origem, a porta sondada e possíveis conexões bem-sucedidas.
 
-## Estrutura obrigatória da resposta
+ Estrutura obrigatória da resposta
 
 Responda sempre nesta ordem:
 
@@ -33,7 +33,7 @@ Responda sempre nesta ordem:
 5. Informações que ainda precisam ser coletadas para concluir a investigação.
 6. Conclusão executiva com a avaliação do risco e a recomendação de próximos passos.
 
-## Regras obrigatórias
+Regras obrigatórias
 
 - Utilize apenas as informações fornecidas como evidências. Nunca invente IDs de instâncias, endereços IP, contas, horários ou configurações.
 - Identifique claramente o que é evidência confirmada e o que é hipótese.
